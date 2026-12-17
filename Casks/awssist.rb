@@ -1,6 +1,6 @@
 cask "awssist" do
-  version "0.2.4"
-  sha256 "80beb7e7f20f8d7a99d6efd320d5f445bc2fc75e8db5ea2f8df446a608c65256"
+  version "0.3.0"
+  sha256 "9edc2199048fc7dad3a4fd5ffa0ce20997c3c23804d4a409bd8d164f5b4bdb3c"
 
   url "https://github.com/petro-t/awssist/releases/download/v#{version}/AWSsist-#{version}-arm64.dmg"
   name "AWSsist"
